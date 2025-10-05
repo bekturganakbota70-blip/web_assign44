@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4 - Responsive Web Design</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center mb-5">Assignment #4 - Responsive Web Design</h1>
+        
+        <!-- Part 1: Media Queries -->
+        <section class="part-section mb-5">
+            <h2 class="part-title">Part 1: Media Queries</h2>
+            
+            <!-- Task 0: Responsive Typography -->
+            <div class="task-section mb-4">
+                <h3 class="task-title">Task 0: Responsive Typography</h3>
+                <div class="responsive-typography">
+                    <h1 class="responsive-heading">This is a Responsive Heading</h1>
+                    <p class="responsive-text">This is a paragraph that changes size based on screen width. 
+                    On mobile devices, the text is smaller for better readability. On tablets, 
+                    it becomes medium-sized, and on desktop computers, it's larger for comfortable reading.</p>
+                    <p class="responsive-text">Try resizing your browser window to see the font sizes change!</p>
+                </div>
+            </div>
+            
+            <!-- Task 1: Responsive Layout with Media Queries -->
+            <div class="task-section mb-4">
+                <h3 class="task-title">Task 1: Responsive Layout with Media Queries</h3>
+                <div class="media-query-layout">
+                    <div class="box box-1">Box 1</div>
+                    <div class="box box-2">Box 2</div>
+                    <div class="box box-3">Box 3</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Part 2: Bootstrap Grid System -->
+        <section class="part-section mb-5">
+            <h2 class="part-title">Part 2: Bootstrap Grid System</h2>
+            
+            <!-- Task 2: Bootstrap Responsive Columns -->
+            <div class="task-section mb-4">
+                <h3 class="task-title">Task 2: Bootstrap Responsive Columns</h3>
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="bootstrap-box bg-primary text-white">Column 1</div>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="bootstrap-box bg-success text-white">Column 2</div>
+                        </div>
+                        <div class="col-12 col-md-12 col-lg-4">
+                            <div class="bootstrap-box bg-warning text-dark">Column 3</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Task 3: Bootstrap Navigation Bar -->
+            <div class="task-section mb-4">
+                <h3 class="task-title">Task 3: Bootstrap Navigation Bar</h3>
+                <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAzMCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiBmaWxsPSIjMDA3YkZGIi8+Cjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0iY2VudHJhbCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0id2hpdGUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtZmFtaWx5PSJBcmlhbCI+TG9nbzwvdGV4dD4KPC9zdmc+" 
+                                 alt="Logo" width="30" height="30" class="d-inline-block align-text-top">
+                            My Website
+                        </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="#">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Services</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </section>
+        
+        <!-- Part 3: Combined Project -->
+        <section class="part-section">
+            <h2 class="part-title">Part 3: Combined Project - Responsive Portfolio</h2>
+            
+            <!-- Task 4: Responsive Portfolio Page -->
+            <div class="task-section">
+                <h3 class="task-title">Task 4: Responsive Portfolio Page</h3>
+                
+                <!-- Bootstrap Navbar for Portfolio -->
+                <nav class="navbar navbar-expand-lg navbar-light bg-light mb-4">
+                    <div class="container">
+                        <a class="navbar-brand fw-bold" href="#">My Portfolio</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNavbar">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="portfolioNavbar">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#home">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#projects">Projects</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#about">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#contact">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                
+                <!-- Main Content -->
+                <div class="container">
+                    <div class="row">
+                        <!-- Left Side - Projects -->
+                        <div class="col-lg-8 mb-4">
+                            <h4 class="section-title">My Projects</h4>
+                            <div class="row">
+                                <!-- Project 1 -->
+                                <div class="col-md-6 mb-3">
+                                    <div class="card project-card">
+                                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxNTAiIHZpZXdCb3g9IjAgMCAxMDAgMTUwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxNTAiIGZpbGw9IiNlMWUxZTEiLz4KPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTk5IiBmb250LXNpemU9IjE0IiBmb250LWZhbWlseT0iQXJpYWwiPlByb2plY3QgSW1hZ2U8L3RleHQ+Cjwvc3ZnPg==" 
+                                             class="card-img-top" alt="Project 1">
+                                        <div class="card-body">
+                                            <h5 class="card-title">E-commerce Website</h5>
+                                            <p class="card-text">A fully responsive online store built with HTML, CSS, and JavaScript.</p>
+                                            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Project 2 -->
+                                <div class="col-md-6 mb-3">
+                                    <div class="card project-card">
+                                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxNTAiIHZpZXdCb3g9IjAgMCAxMDAgMTUwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxNTAiIGZpbGw9IiNlMWUxZTEiLz4KPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTk5IiBmb250LXNpemU9IjE0IiBmb250LWZhbWlseT0iQXJpYWwiPlByb2plY3QgSW1hZ2U8L3RleHQ+Cjwvc3ZnPg==" 
+                                             class="card-img-top" alt="Project 2">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Weather App</h5>
+                                            <p class="card-text">Real-time weather application with location detection.</p>
+                                            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Project 3 -->
+                                <div class="col-md-6 mb-3">
+                                    <div class="card project-card">
+                                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxNTAiIHZpZXdCb3g9IjAgMCAxMDAgMTUwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxNTAiIGZpbGw9IiNlMWUxZTEiLz4KPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTk5IiBmb250LXNpemU9IjE0IiBmb250LWZhbWlseT0iQXJpYWwiPlByb2plY3QgSW1hZ2U8L3RleHQ+Cjwvc3ZnPg==" 
+                                             class="card-img-top" alt="Project 3">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Task Manager</h5>
+                                            <p class="card-text">Productivity app for managing daily tasks and deadlines.</p>
+                                            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Project 4 -->
+                                <div class="col-md-6 mb-3">
+                                    <div class="card project-card">
+                                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxNTAiIHZpZXdCb3g9IjAgMCAxMDAgMTUwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxNTAiIGZpbGw9IiNlMWUxZTEiLz4KPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTk5IiBmb250LXNiemU9IjE0IiBmb250LWZhbWlseT0iQXJpYWwiPlByb2plY3QgSW1hZ2U8L3RleHQ+Cjwvc3ZnPg==" 
+                                             class="card-img-top" alt="Project 4">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Blog Platform</h5>
+                                            <p class="card-text">Content management system for bloggers and writers.</p>
+                                            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Right Side - Sidebar -->
+                        <div class="col-lg-4">
+                            <div class="sidebar">
+                                <h4 class="section-title">About Me</h4>
+                                <div class="card mb-3">
+                                    <div class="card-body text-center">
+                                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjUwIiBmaWxsPSIjMDA3Y0ZGIi8+CjxjaXJjbGUgY3g9IjUwIiBjeT0iNDAiIHI9IjIwIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMzUgODBDMzUgNjUgNjUgNjUgNjUgODBDNjUgODAgNjUgODUgNTAgODVDMzUgODUgMzUgODAgMzUgODBaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4=" 
+                                             alt="Profile" class="rounded-circle mb-3" width="100" height="100">
+                                        <h5>John Doe</h5>
+                                        <p class="text-muted">Web Developer</p>
+                                        <p>Passionate about creating responsive and user-friendly web applications.</p>
+                                    </div>
+                                </div>
+                                
+                                <h5 class="mt-4">Contact Info</h5>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">📧 email@example.com</li>
+                                    <li class="mb-2">📱 +7 (777) 123-4567</li>
+                                    <li class="mb-2">📍 Astana, Kazakhstan</li>
+                                </ul>
+                                
+                                <h5 class="mt-4">Skills</h5>
+                                <div class="skill-tags">
+                                    <span class="badge bg-primary me-1 mb-1">HTML</span>
+                                    <span class="badge bg-primary me-1 mb-1">CSS</span>
+                                    <span class="badge bg-primary me-1 mb-1">JavaScript</span>
+                                    <span class="badge bg-primary me-1 mb-1">Bootstrap</span>
+                                    <span class="badge bg-primary me-1 mb-1">React</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Footer -->
+                <footer class="bg-dark text-white text-center py-3 mt-5">
+                    <div class="container">
+                        <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+                        <p class="mb-0">Follow me: 
+                            <a href="#" class="text-white">LinkedIn</a> | 
+                            <a href="#" class="text-white">GitHub</a> | 
+                            <a href="#" class="text-white">Twitter</a>
+                        </p>
+                    </div>
+                </footer>
+            </div>
+        </section>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

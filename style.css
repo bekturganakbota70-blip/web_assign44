@@ -1,0 +1,189 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+.part-section {
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.part-title {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.task-section {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.task-title {
+    color: #495057;
+    margin-bottom: 15px;
+}
+
+/* Part 1: Task 0 - Responsive Typography */
+.responsive-typography {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.responsive-heading {
+    color: #333;
+    margin-bottom: 15px;
+    /* Default font size for mobile */
+    font-size: 1.5rem;
+}
+
+.responsive-text {
+    color: #666;
+    margin-bottom: 10px;
+    /* Default font size for mobile */
+    font-size: 0.9rem;
+}
+
+/* Media Queries for Typography */
+/* Tablet */
+@media (min-width: 768px) {
+    .responsive-heading {
+        font-size: 2rem;
+    }
+    .responsive-text {
+        font-size: 1rem;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .responsive-heading {
+        font-size: 2.5rem;
+    }
+    .responsive-text {
+        font-size: 1.1rem;
+    }
+}
+
+/* Part 1: Task 1 - Media Query Layout */
+.media-query-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+.box {
+    padding: 30px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box-1 { background: #007bff; }
+.box-2 { background: #28a745; }
+.box-3 { background: #dc3545; }
+
+/* Media Queries for Layout */
+/* Tablet */
+@media (min-width: 768px) {
+    .media-query-layout {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .box {
+        flex: 1 1 calc(50% - 15px);
+        min-width: calc(50% - 15px);
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .media-query-layout {
+        flex-wrap: nowrap;
+    }
+    .box {
+        flex: 1;
+        min-width: auto;
+    }
+}
+
+/* Part 2: Task 2 - Bootstrap Columns */
+.bootstrap-box {
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Part 3: Task 4 - Portfolio Styles */
+.section-title {
+    color: #333;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.sidebar {
+    position: sticky;
+    top: 20px;
+}
+
+.skill-tags {
+    margin-bottom: 15px;
+}
+
+/* Custom Media Queries for Portfolio */
+/* Hide sidebar on mobile */
+@media (max-width: 991px) {
+    .sidebar {
+        position: static;
+        margin-top: 30px;
+    }
+}
+
+/* Adjust project cards on mobile */
+@media (max-width: 767px) {
+    .project-card {
+        margin-bottom: 20px;
+    }
+    
+    .section-title {
+        font-size: 1.3rem;
+    }
+}
+
+/* Large desktop adjustments */
+@media (min-width: 1200px) {
+    .project-card .card-body {
+        padding: 1.5rem;
+    }
+}
